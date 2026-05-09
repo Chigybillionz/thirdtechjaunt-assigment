@@ -1,0 +1,13 @@
+{
+  "_id": "507f1f77bcf86cd799439011",
+  "fullName": "chigozie okorie",
+  "email": "chigozie.okorie@example.com",
+  "phoneNumber": "+2347081104367",
+  "skillCategory": "Web Dev",
+  "gender": "Male",
+  "address": "enugu, nigeria",
+  "isVerified": true,
+  "createdAt": "2025-05-09T10:30:00.000Z",
+  "updatedAt": "2025-05-09T11:45:00.000Z",
+  "__v": 0
+}

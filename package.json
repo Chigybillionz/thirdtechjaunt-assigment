@@ -1,0 +1,22 @@
+{
+  "name": "gigflow-api",
+  "version": "1.0.0",
+  "description": "GigFlow Pro Onboarding API - Service Provider Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "gigflow",
+    "service-provider",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0",
+    "dotenv": "^16.0.3"
+  }
+}
