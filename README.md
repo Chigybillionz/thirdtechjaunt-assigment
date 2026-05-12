@@ -2,11 +2,11 @@
 
 A robust Service Provider Management System API built with Node.js, Express, and MongoDB.
 
-## 📋 Project Overview
+##  Project Overview
 
 GigFlow is a platform connecting independent contractors (freelancers) with local clients. This API handles professional profiles, skill categorization, and a verification workflow.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -47,7 +47,7 @@ npm start
 
 Server will run on `http://localhost:5000`
 
-## 📊 Data Model
+## Data Model
 
 | Field         | Type    | Details                                     |
 | :------------ | :------ | :------------------------------------------ |
@@ -68,12 +68,12 @@ POST /providers
 Content-Type: application/json
 
 {
-  "fullName": "John Doe",
-  "email": "john@example.com",
-  "phoneNumber": "+1-234-567-8900",
+  "fullName": "okorie chigozie",
+  "email": "okoriechigozie99@gmail.com",
+  "phoneNumber": "+234",
   "skillCategory": "Web Dev",
   "gender": "Male",
-  "address": "123 Main Street, New York, NY 10001"
+  "address": "123 Main Street, enugu statte nigeria"
 }
 ```
 
@@ -102,8 +102,8 @@ PATCH /providers/:id
 Content-Type: application/json
 
 {
-  "fullName": "Jane Doe",
-  "phoneNumber": "+1-987-654-3210"
+  "fullName": "okorie chigozie",
+  "phoneNumber": "+2347081104"
 }
 ```
 
